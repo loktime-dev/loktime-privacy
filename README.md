@@ -55,4 +55,4 @@ LokTime не собирает:
 
 По вопросам работы приложения:
 
-Email: loktime.app@gmail.com
+Email: a_isakaev@mail.ru
